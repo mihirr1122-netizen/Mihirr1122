@@ -26,6 +26,18 @@ I enjoy learning new technologies and building practical projects that solve rea
 - Python & SQL
 - Power BI
 
+  
+## 🚀 My Projects
+
+## GymProgress
+AI-assisted fitness tracking application focused on workout management and progress tracking.
+
+### StoryForge AI Studio
+AI-assisted creative platform for storytelling, script generation, character creation and animation workflows.
+
+*Both projects are developed with the assistance of AI tools.*
+
+
 ## 🤝 Connect With Me
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/thakur-mihir-singh-rajput/)
 
